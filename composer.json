@@ -13,7 +13,7 @@
         "spryker/zed-request": "^3.18.1"
     },
     "require-dev": {
-        "spryker/code-sniffer": "^0.17.18"
+        "spryker/code-sniffer": "*"
     },
     "autoload": {
         "psr-4": {
@@ -33,11 +33,14 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.0.x-dev"
+            "dev-main": "1.0.x-dev"
         }
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     },
     "suggest": {
         "spryker/customer": "If you want to use CompanyRepresentativeCustomerTransferExpanderPlugin."
